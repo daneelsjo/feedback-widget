@@ -16,6 +16,6 @@
     "firebase-functions": "^6.0.0"
   },
   "devDependencies": {
-    "firebase-tools": "^13.0.0"
+    "firebase-tools": "^16.0.0"
   }
 }
